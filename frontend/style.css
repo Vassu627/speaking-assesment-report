@@ -1,0 +1,98 @@
+/* Reset*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    padding: 40px;
+}
+
+/* main container*/
+
+.report-container {
+    max-width:  800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/*heading*/
+
+h1{
+    margin-bottom: 15px;
+    text-align: center;
+    color: #222;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.overall-score{
+    font-size: 36px;
+    font-weight: bold;
+    color:#2563eb;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.skills {
+    margin-top: 20px;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill label {
+    font-weight: 600;
+    color: #333;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.bar {
+    width: 100%;
+    height: 12px;
+    background-color: #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.bar div{
+    height:100%;
+    width: 0%;
+    background-color: #3b82f6;
+    border-radius: 6px;
+    transition: width 0.6s ease;
+}
+
+.skill span{
+    font-size: 14px;
+    color: #555;
+    margin-top: 5px;
+    display: inline-block;
+}
+
+.feedback{
+    margin-top: 30px;
+    padding: 20px;
+    background: #f9fafb;
+    border-left: 4px solid #2563eb;
+    border-radius: 6px;
+}
+
+.feedback p{
+    font-size: 16px;
+    color:#444;
+    line-height: 1.6;
+}

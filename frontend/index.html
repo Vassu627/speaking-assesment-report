@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Speaking Assessment Report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="report-container">
+    <h1>Speaking Assessment Report</h1>
+
+    <!-- Summary of Scores -->
+    <section class="summary">
+      <h2>Summary of Scores</h2>
+
+      <div class="overall-score">
+        <span id="overallScore">--</span> / 9
+      </div>
+
+      <div class="skills">
+        <div class="skill">
+          <label>Pronunciation</label>
+          <div class="bar"><div id="pronunciationBar"></div></div>
+          <span id="pronunciationScore"></span>
+        </div>
+
+        <div class="skill">
+          <label>Fluency</label>
+          <div class="bar"><div id="fluencyBar"></div></div>
+          <span id="fluencyScore"></span>
+        </div>
+
+        <div class="skill">
+          <label>Vocabulary</label>
+          <div class="bar"><div id="vocabularyBar"></div></div>
+          <span id="vocabularyScore"></span>
+        </div>
+
+        <div class="skill">
+          <label>Grammar</label>
+          <div class="bar"><div id="grammarBar"></div></div>
+          <span id="grammarScore"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Descriptive Feedback -->
+    <section class="feedback">
+      <h2>Descriptive Feedback</h2>
+      <p id="feedbackText">Loading feedback...</p>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
